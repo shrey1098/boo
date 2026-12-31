@@ -4,7 +4,7 @@ YouTube Shorts for children under 8. Fun, easy stories with one gentle good valu
 
 ## Rules that never change
 1. Nothing goes in `queue.json` until the owner has approved that exact video. Only the owner, in chat, can approve.
-2. Uploads are private and Made for Kids. Making a video public needs the owner's OK.
+2. Uploads are Made for Kids and start private. The owner agreed (31 Dec 2026) that an approved video goes public by itself 2 hours after upload, unless they stop it.
 3. Every description says "Voices are computer-generated." (the voice licence requires it).
 4. Original characters, stories and music only. No brands, known characters or songs.
 5. Safe stories: no violence, cruelty, scary endings, or stunts a child could copy and get hurt.
