@@ -1,0 +1,11 @@
+node_modules
+models
+cache
+out
+*.wav
+*.v.mp4
+*.tl.json
+*_sheet.jpg
+lines.json
+__pycache__
+package-lock.json
